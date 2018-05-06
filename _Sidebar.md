@@ -1,0 +1,1 @@
+[Rules](https://github.com/Shorthorn-Studios/shbrowse/wiki/Rules)
