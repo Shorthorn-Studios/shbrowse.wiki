@@ -1,1 +1,1 @@
-Welcome to the shbrowse wiki!
+Please read the rules on editing pages.
