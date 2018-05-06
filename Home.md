@@ -1,1 +1,1 @@
-Please read the rules on editing pages.
+Please read the rules.
